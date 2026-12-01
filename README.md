@@ -24,3 +24,5 @@ Organized by Data Structures and Algorithms (DSA) topics.
 | # | Problem | Difficulty | Topic | Solution |
 |---|---|---|---|---|
 | 1 | Two Sum | Easy | Array, Hash Table | [Python](01-arrays-hashing/0001_two_sum.py) |
+| 217 | Contains Duplicate | Array / Hash Set | [Code](Arrays_Hashing/0002_Contains_Duplicate.py) |
+| 242 | Valid Anagram | Array-Hashing | [Code] (01-arrays-hashing\0003_anagram.py)
